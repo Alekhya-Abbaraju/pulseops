@@ -11,6 +11,28 @@ It uses the supplied 30-day service usage dataset and pairs a Java 21 / Spring B
 - **Data trust panel:** surfaces exact duplicates, missing p95 measurements, negative cost and service-label casing.
 - **Service/date/search filters:** lets the operator narrow the evidence without leaving the dashboard.
 
+## Workspaces
+
+PulseOps provides six focused workspaces:
+
+1. **Overview** — A morning operations briefing with key
+   metrics, performance signals and investigation priorities.
+
+2. **Service Health** — Service-level reliability,
+   error rates and latency comparisons across all services.
+
+3. **Incident Radar** — Highlights performance regressions
+   with supporting evidence and investigation guidance.
+
+4. **Data Quality** — Explains anomalies in the source dataset,
+   including duplicates, missing latency and negative costs.
+
+5. **Trend Explorer** — Explores service performance trends
+   across selectable metrics and reporting periods.
+
+6. **Service Catalogue** — Provides a consolidated view
+   of the eight monitored services.
+   
 ## Stack
 - Java 21, Spring Boot 3.4, Jackson
 - React, TypeScript, Vite, Recharts, Lucide
