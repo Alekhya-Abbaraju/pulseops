@@ -1,0 +1,10 @@
+services:
+  api:
+    build: ./backend
+    ports: ["8080:8080"]
+  web:
+    build: ./frontend
+    ports: ["4173:4173"]
+    environment:
+      - VITE_API_URL=http://localhost:8080/api
+    depends_on: [api]
