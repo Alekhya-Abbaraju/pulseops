@@ -92,17 +92,27 @@ The dashboard is intentionally decision-first: it leads with the detected regres
 
 ## Dashboard Preview
 
-### Overview
-![PulseOps Overview](screenshots/overview.png)
+### 1. Operations Overview
+<img width="1917" height="1078" alt="Overview-Topcontent" src="https://github.com/user-attachments/assets/c2088f4b-2138-479a-b174-0512d5a9a95e" />
 
-### Service Health
-![Service Health](screenshots/service-health.png)
+<img width="1917" height="1077" alt="Overview-Bottom" src="https://github.com/user-attachments/assets/189fa2f3-eda3-4f76-866d-9eabf015cf18" />
 
-### Incident Radar
-![Incident Radar](screenshots/incident-radar.png)
+### 2. Service Health
 
-### Data Quality
-![Data Quality](screenshots/data-quality.png)
+<img width="1917" height="1078" alt="Service-health" src="https://github.com/user-attachments/assets/593159e2-484b-4eaf-8da0-8505731d9cd0" />
 
-### Trend Explorer
-![Trend Explorer](screenshots/trends.png)
+### 3. Incident Radar
+
+<img width="1917" height="1076" alt="Incident-radar" src="https://github.com/user-attachments/assets/80bd7674-fa81-4355-9ab2-c8a3ec3ff286" />
+
+### 4. Data Quality
+<img width="1916" height="1077" alt="Data-quality" src="https://github.com/user-attachments/assets/6a7fa331-2792-42c0-86d3-81595da95f14" />
+
+
+### 5. Trend Explorer
+<img width="1917" height="1078" alt="Trend-explorer" src="https://github.com/user-attachments/assets/a62b6f70-cff3-4e95-afae-67124f137acb" />
+
+### 6. Service Catalague
+<img width="1916" height="1065" alt="Service-catalogue" src="https://github.com/user-attachments/assets/46d0235d-c04b-436d-ae15-8f39d6af30a4" />
+
+
