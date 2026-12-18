@@ -89,3 +89,20 @@ mvn test
 
 ## Design notes
 The dashboard is intentionally decision-first: it leads with the detected regression, explains its evidence, and links the operator into a focused service view. Risk indicators use deterministic rules and transparent calculations; no black-box AI claims are made.
+
+## Dashboard Preview
+
+### Overview
+![PulseOps Overview](screenshots/overview.png)
+
+### Service Health
+![Service Health](screenshots/service-health.png)
+
+### Incident Radar
+![Incident Radar](screenshots/incident-radar.png)
+
+### Data Quality
+![Data Quality](screenshots/data-quality.png)
+
+### Trend Explorer
+![Trend Explorer](screenshots/trends.png)
