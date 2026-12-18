@@ -2,7 +2,6 @@ import { useEffect, useMemo, useState } from "react";
 import {
   Activity,
   AlertTriangle,
-  ArrowDownRight,
   ArrowUpRight,
   Bell,
   CheckCircle2,
@@ -29,9 +28,6 @@ import {
   Tooltip,
   XAxis,
   YAxis,
-  Bar,
-  BarChart,
-  Cell,
   Line,
   LineChart,
 } from "recharts";
